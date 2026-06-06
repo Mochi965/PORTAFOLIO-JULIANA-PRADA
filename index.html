@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Juliana Prada Ospina | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<style>
+
+:root{
+--gold:#C7A76C;
+--gold-soft:#DCC08D;
+--wine:#4A1E2B;
+--cream:#F5F0EA;
+--black:#111111;
+--gray:#666;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Cormorant Garamond', serif;
+background:var(--cream);
+color:var(--black);
+overflow-x:hidden;
+}
+
+/* Ornamentación */
+
+body::before{
+content:"❀";
+position:fixed;
+top:30px;
+left:30px;
+font-size:90px;
+opacity:.08;
+color:var(--wine);
+z-index:-1;
+}
+
+body::after{
+content:"✦";
+position:fixed;
+bottom:30px;
+right:30px;
+font-size:80px;
+opacity:.08;
+color:var(--gold);
+z-index:-1;
+}
+
+section{
+padding:120px 8%;
+}
+
+.section-title{
+font-family:'Cinzel';
+font-size:3rem;
+text-align:center;
+color:var(--wine);
+margin-bottom:70px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<style>
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(245,240,234,.95);
+backdrop-filter:blur(10px);
+z-index:1000;
+border-bottom:1px solid rgba(199,167,108,.2);
+}
+
+.logo{
+font-family:'Cinzel';
+font-size:30px;
+font-weight:700;
+color:var(--wine);
+}
+
+nav ul{
+display:flex;
+gap:40px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:black;
+font-size:20px;
+transition:.4s;
+}
+
+nav a:hover{
+color:var(--wine);
+}
+
+</style>
+
+<nav>
+
+<div class="logo">Juliana</div>
+
+<ul>
+<li><a href="#about">Sobre mí</a></li>
+<li><a href="#education">Formación</a></li>
+<li><a href="#experience">Experiencia</a></li>
+<li><a href="#skills">Habilidades</a></li>
+<li><a href="#contact">Contacto</a></li>
+</ul>
+
+</nav>
+
+<style>
+
+.hero{
+min-height:100vh;
+display:grid;
+grid-template-columns:1fr 1fr;
+align-items:center;
+padding:120px 8%;
+gap:60px;
+}
+
+.hero h1{
+font-family:'Cinzel';
+font-size:6rem;
+color:var(--wine);
+line-height:1;
+}
+
+.hero span{
+color:var(--gold);
+}
+
+.hero p{
+font-size:1.5rem;
+line-height:1.8;
+margin-top:30px;
+}
+
+.frame{
+border:3px solid var(--gold);
+border-radius:25px;
+padding:20px;
+background:white;
+box-shadow:0 20px 50px rgba(0,0,0,.15);
+}
+
+.frame img{
+width:250px;
+height:250px;
+}
+
+.social-btn{
+display:inline-block;
+margin-top:30px;
+padding:14px 28px;
+background:var(--wine);
+color:white;
+border-radius:50px;
+text-decoration:none;
+}
+
+</style>
+
+<section class="hero">
+
+<div>
+
+<p style="letter-spacing:6px;color:var(--gold)">
+PORTFOLIO PROFESIONAL
+</p>
+
+<h1>Juliana <span>Prada</span> Ospina</h1>
+
+<p>
+
+Estudiante de Administración con experiencia en procesos administrativos,
+gestión documental y atención al cliente.
+
+</p>
+
+<a class="social-btn"
+href="https://instagram.com/julii.ospina">
+
+Instagram
+
+</a>
+
+</div>
+
+<div class="frame">
+
+<img src="Screenshot_20250628_170933_Photos-removebg-preview.png" alt="Foto de perfil">
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">Acerca de mí</h2>
+
+<div class="card">
+
+<p style="font-size:1.5rem;line-height:2">
+
+Estudiante de Administración con experiencia en procesos administrativos,
+gestión documental y atención al cliente.
+
+Apasionada por la optimización de procesos, calidad en la ejecución de tareas
+y diseño de soluciones innovadoras y eficaces.
+
+Mi objetivo es aplicar mis conocimientos y habilidades en un entorno profesional
+que me permita contribuir al éxito y crecimiento de la empresa.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2 class="section-title">
+Formación Académica
+</h2>
+
+<div class="card">
+
+<h3>
+Tecnología en Gestión Administrativa
+</h3>
+
+<p>
+Instituto Tecnológico Metropolitano
+2025
+</p>
+
+<br>
+
+<h3>
+Administración Tecnológica
+</h3>
+
+<p>
+Instituto Tecnológico Metropolitano
+Actualidad
+</p>
+
+</div>
+
+</section>
+
+<style>
+
+.timeline{
+max-width:1100px;
+margin:auto;
+position:relative;
+}
+
+.timeline::before{
+content:'';
+position:absolute;
+left:50%;
+transform:translateX(-50%);
+width:3px;
+height:100%;
+background:linear-gradient(
+to bottom,
+transparent,
+var(--gold),
+transparent
+);
+}
+
+.timeline-item{
+width:50%;
+padding:25px;
+position:relative;
+}
+
+.timeline-item:nth-child(odd){
+left:0;
+}
+
+.timeline-item:nth-child(even){
+left:50%;
+}
+
+.timeline-content{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+border-top:4px solid var(--gold);
+}
+
+.timeline-content h3{
+color:var(--wine);
+font-size:1.8rem;
+margin-bottom:10px;
+}
+
+.timeline-content h4{
+color:var(--gold);
+font-size:1.2rem;
+margin-bottom:15px;
+}
+
+.timeline-content ul{
+padding-left:20px;
+line-height:1.8;
+}
+
+</style>
+
+<section id="experience">
+
+<h2 class="section-title">
+Experiencia Profesional
+</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<div class="timeline-content">
+
+<h3>Óptica Contemporánea SAS</h3>
+
+<h4>
+Auxiliar Administrativo
+<br>
+Febrero 2025 – Julio 2026
+</h4>
+
+<ul>
+<li>Atención al cliente interno y externo.</li>
+
+<li>Optimización de tiempos de atención en un 25%.</li>
+
+<li>Manejo de agenda y documentación administrativa.</li>
+
+<li>Apoyo en campañas para atracción de aliados comerciales.</li>
+
+<li>Resolución de incidencias y gestión multitarea.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="timeline-item">
+
+<div class="timeline-content">
+
+<h3>Transportes Saferbo</h3>
+
+<h4>
+Auxiliar de Facturación
+<br>
+Noviembre 2023 – Mayo 2024
+</h4>
+
+<ul>
+
+<li>Digitalización de altos volúmenes documentales.</li>
+
+<li>Reducción del tiempo de búsqueda en un 30%.</li>
+
+<li>Apoyo en procesos administrativos internos.</li>
+
+<li>Gestión de guías y facturas físicas y digitales.</li>
+
+<li>Mejora de trazabilidad documental.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+.skills-container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.skill{
+padding:15px 30px;
+border-radius:50px;
+background:linear-gradient(
+135deg,
+var(--wine),
+#6a3042
+);
+
+color:white;
+font-size:1.2rem;
+letter-spacing:1px;
+box-shadow:0 8px 15px rgba(0,0,0,.1);
+transition:.4s;
+}
+
+.skill:hover{
+transform:translateY(-5px);
+}
+
+</style>
+
+<section id="skills">
+
+<h2 class="section-title">
+Habilidades
+</h2>
+
+<div class="skills-container">
+
+<div class="skill">Gestión Documental</div>
+
+<div class="skill">Bases de Datos</div>
+
+<div class="skill">Microsoft Office</div>
+
+<div class="skill">Liderazgo</div>
+
+<div class="skill">Comunicación Efectiva</div>
+
+<div class="skill">Proactividad</div>
+
+<div class="skill">Gestión Administrativa</div>
+
+<div class="skill">Organización</div>
+
+<div class="skill">Atención al Cliente</div>
+
+</div>
+
+</section>
+
+<style>
+
+.contact-card{
+
+max-width:900px;
+margin:auto;
+
+padding:50px;
+
+background:white;
+
+border-radius:25px;
+
+box-shadow:0 15px 30px rgba(0,0,0,.08);
+
+text-align:center;
+
+}
+
+.contact-card h3{
+
+font-family:'Cinzel';
+
+font-size:2rem;
+
+color:var(--wine);
+
+margin-bottom:30px;
+
+}
+
+.contact-info{
+
+font-size:1.5rem;
+
+line-height:2.2;
+
+}
+
+.contact-info span{
+
+color:var(--gold);
+
+font-weight:bold;
+
+}
+
+</style>
+
+<section id="contact">
+
+<h2 class="section-title">
+Contacto
+</h2>
+
+<div class="contact-card">
+
+<h3>
+Trabajemos juntos
+</h3>
+
+<div class="contact-info">
+
+📍 Medellín, Colombia
+
+<br><br>
+
+📧 julianapradaospina63@gmail.com
+
+<br><br>
+
+📱 +57 3022458413
+
+<br><br>
+
+📷 Instagram:
+@julii.ospina
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div style="
+font-family:Cinzel;
+font-size:2rem;
+margin-bottom:20px;
+color:#C7A76C;
+">
+
+✦ Juliana Prada Ospina ✦
+
+</div>
+
+<div style="
+font-size:1.2rem;
+line-height:2;
+">
+
+Portafolio Profesional
+
+<br>
+
+Administración • Gestión • Innovación
+
+</div>
+
+</footer>
+
+<style>
+
+footer{
+
+background:#111;
+
+color:white;
+
+padding:80px 20px;
+
+text-align:center;
+
+margin-top:100px;
+
+}
+
+</style>
+
+<button class="pdf-btn"
+onclick="downloadPDF()">
+
+Descargar Portafolio PDF
+
+</button>
+
+<style>
+
+.pdf-btn{
+
+position:fixed;
+
+bottom:30px;
+
+right:30px;
+
+background:var(--wine);
+
+color:white;
+
+border:none;
+
+padding:18px 30px;
+
+border-radius:50px;
+
+font-size:1rem;
+
+cursor:pointer;
+
+box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+transition:.4s;
+
+z-index:999;
+
+}
+
+.pdf-btn:hover{
+
+background:var(--gold);
+
+color:black;
+
+transform:translateY(-5px);
+
+}
+
+</style>
+
+<script>
+
+function downloadPDF(){
+
+const element=document.body;
+
+html2pdf()
+
+.set({
+
+margin:0,
+
+filename:'Juliana_Prada_Portafolio.pdf',
+
+image:{
+type:'jpeg',
+quality:1
+},
+
+html2canvas:{
+scale:2
+},
+
+jsPDF:{
+unit:'mm',
+format:'a4',
+orientation:'portrait'
+}
+
+})
+
+.from(element)
+
+.save();
+
+}
+
+</script>
+
+</body>
+</html>
